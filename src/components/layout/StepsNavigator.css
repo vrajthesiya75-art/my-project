@@ -1,0 +1,92 @@
+/* StepsNavigator.css */
+
+.stepper-wrapper-no-slider {
+  width: 100%;
+  /* max-width: 1200px; */
+  margin: 0 auto;
+  /* padding: 40px 20px; */
+  background-color: #0f172a; /* dark background */
+}
+
+.steps-container-no-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; /* Allows wrapping on very small screens */ 
+}
+
+.step-item-no-slider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+
+.step-item-no-slider:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: translateY(-2px);
+}
+
+.step-item-no-slider:active {
+  transform: translateY(0);
+}
+
+.step-circle-no-slider {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  background-color: #2f3349;
+  color: white;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.step-circle-no-slider.active {
+  background-color: #9333ea; /* purple when active */
+}
+
+.step-title-no-slider {
+  font-size: 18px;
+  color: #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.step-title-no-slider.active {
+  font-weight: bold;
+  color: white;
+}
+
+.chevron-no-slider {
+  width: 32px;
+  height: 32px;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+/* Responsive: stack vertically on very small screens */
+@media (max-width: 640px) {
+  .steps-container-no-slider {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .step-item-no-slider {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .chevron-no-slider {
+    transform: rotate(90deg);
+  }
+}
